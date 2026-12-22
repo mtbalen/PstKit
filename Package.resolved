@@ -1,0 +1,24 @@
+{
+  "originHash" : "800b9a9eb77604d6faa5f94fc85c3591f233a69a5d09797d554c8c1fe01edab0",
+  "pins" : [
+    {
+      "identity" : "cfbkit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/mtbalen/CfbKit",
+      "state" : {
+        "revision" : "a516dbdd6c15bb774f33f542402f6768ceb51b4a",
+        "version" : "0.1.0"
+      }
+    },
+    {
+      "identity" : "msgkit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/mtbalen/MsgKit",
+      "state" : {
+        "revision" : "ec73834bc2f0cc18d8f349fa99fad49784956577",
+        "version" : "0.4.2"
+      }
+    }
+  ],
+  "version" : 3
+}
