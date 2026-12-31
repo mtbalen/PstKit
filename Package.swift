@@ -4,7 +4,7 @@ import PackageDescription
 // PstKit: Outlook's .pst and .ost (MS-PST) read in Swift, each message given back as MsgKit's MsgMessage.
 let package = Package(
     name: "PstKit",
-    platforms: [.macOS(.v14)],
+    platforms: [.macOS(.v14), .iOS(.v16)],
     products: [
         .library(name: "PstKit", targets: ["PstKit"]),
         .executable(name: "pstkit", targets: ["PstKitCLI"]),
