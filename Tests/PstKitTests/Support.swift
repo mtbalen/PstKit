@@ -7,7 +7,7 @@ import MsgKit
 enum Samples {
     static let folder: URL = {
         if let path = ProcessInfo.processInfo.environment["PSTKIT_SAMPLES"] { return URL(fileURLWithPath: path) }
-        return FileManager.default.homeDirectoryForCurrentUser.appendingPathComponent("Developer/Samples/pst")
+        return URL(fileURLWithPath: NSHomeDirectory(), isDirectory: true).appendingPathComponent("Developer/Samples/pst")
     }()
 
     static func url(_ name: String) -> URL { folder.appendingPathComponent(name) }

@@ -24,7 +24,7 @@ mailbox can be read as an email of its own.
   damaged), and a message that can't be read doesn't stop the rest. The parsers are fuzzed with damaged and truncated
   files.
 
-Foundation only, macOS 14 or later. Depends on [MsgKit](https://github.com/mtbalen/MsgKit) 0.4.2, whose message
+The library targets macOS 14 or later and iOS 16 or later. Depends on [MsgKit](https://github.com/mtbalen/MsgKit) 0.4.2, whose message
 model PstKit fills.
 
 ## Using it
